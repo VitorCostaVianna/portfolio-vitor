@@ -1,0 +1,8 @@
+/* App.css overrides */
+.footer {
+  padding: 2rem 0;
+  text-align: center;
+  border-top: var(--glass-border);
+  background: var(--bg-surface);
+  margin-top: 4rem;
+}
